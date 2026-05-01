@@ -1,0 +1,46 @@
+ body {
+    background-color: #ece6da;
+    color: #1747bb;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 22px;
+}
+
+a {
+    color: #e6e6fa;       
+}
+
+a:visited {
+    color: #e6e6fa;      
+}
+.typing-container {
+  display: inline-block;
+  overflow: hidden; 
+  border-right: 3px solid #1747bb; 
+  white-space: nowrap; 
+  width: 0;
+  animation: 
+    typing 3.5s steps(60, end) forwards,
+    caret 0.75s step-end infinite;
+}
+
+@keyframes typing {
+  from { width: 0 }
+  to { width: 100% }
+}
+
+@keyframes caret {
+  from, to { border-color: transparent }
+  50% { border-color: #ece6da }
+}
+@keyframes blink {
+    0% { opacity: 1; }
+    50% { opacity: 0.1; }
+    100% { opacity: 1; }
+}
+
+.blinking-text {
+    animation: blink 1.5s infinite;
+    color: #e6e6fa; 
+    font-weight: bold;
+    letter-spacing: 2px;
+}

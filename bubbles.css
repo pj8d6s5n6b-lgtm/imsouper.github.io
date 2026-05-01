@@ -1,0 +1,38 @@
+.bubbles-container {
+  display: flex;
+  flex-wrap: wrap; 
+  gap: 20px;       
+  justify-content: center; 
+}
+
+.bubbles {
+  width: calc(33.33% - 20px); 
+  border-radius: 20px;
+  background: linear-gradient(
+    to bottom right,
+    rgba(10, 69, 207, 0.5),
+    rgba(125, 94, 220, 0.5)
+  );
+  color: #ece6da; 
+  backdrop-filter: blur(10px);
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box; 
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.bubble-img {
+  display: block;      
+  margin: 10px auto;   
+  width: 120px;
+  height: 120px;
+  border-radius: 20px;
+  object-fit: cover;  
+  transition: transform 0.3s ease;
+}
+.bubbles:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
